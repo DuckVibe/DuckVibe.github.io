@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="no-referrer">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-    <title>Listing Studio connected</title>
+    <title>Etsy approval received</title>
     <style>
       body { background: #f4f7fb; color: #1e293b; font: 17px/1.5 system-ui, sans-serif; margin: 0; }
       main { background: #fff; border: 1px solid #d8e0ec; border-radius: 14px; box-shadow: 0 8px 24px #17255412; margin: 10vh auto; max-width: 620px; padding: 32px; }
@@ -18,7 +18,7 @@
   <body>
     <main>
       <h1>Etsy approval received</h1>
-      <p>Return to Listing Studio, paste this page’s complete address into the callback field, then choose <strong>Complete connection</strong>.</p>
+      <p>Return to <strong>BK Profit</strong> or Listing Studio, paste this page’s complete address into the callback field, then choose <strong>Complete connection</strong>.</p>
       <button type="button" id="copy">Copy this page address</button>
       <p class="note">Do not share the copied address. This page stores no Etsy key, token, shop data, or listing data.</p>
       <p class="note">The term “Etsy” is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
@@ -30,7 +30,7 @@
         try {
           await navigator.clipboard.writeText(window.location.href);
           history.replaceState({}, document.title, window.location.pathname);
-          button.textContent = 'Copied — return to Listing Studio';
+          button.textContent = 'Copied — return to BK Profit';
         } catch {
           button.textContent = 'Could not copy — manually copy the full address';
         }
